@@ -1,10 +1,10 @@
 {
   "name": "PancakeSwap Extended",
-  "timestamp": "2024-09-19T10:57:12.436Z",
+  "timestamp": "2026-12-03T15:35:00.000Z",
   "version": {
     "major": 2,
     "minor": 16,
-    "patch": 245
+    "patch": 246
   },
   "logoURI": "https://pancakeswap.finance/logo.png",
   "keywords": [
@@ -253,9 +253,19 @@
       "logoURI": "https://tokens.pancakeswap.finance/images/0x0Eb3a705fc54725037CC9e008bDede697f62F335.png"
     },
     {
+      "name": "AUREA",
+      "symbol": "AUR",
+      "address": "0xf79762C9B03D9Ba494546be1aCa5eC1D5fbeed6F",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tools.aureaswap.com/token-aur.png"
+    },
+    {
       "name": "AUTOv2",
       "symbol": "AUTO",
       "address": "0xa184088a740c695E156F91f5cC086a06bb78b827",
+
+      
       "chainId": 56,
       "decimals": 18,
       "logoURI": "https://tokens.pancakeswap.finance/images/0xa184088a740c695E156F91f5cC086a06bb78b827.png"
