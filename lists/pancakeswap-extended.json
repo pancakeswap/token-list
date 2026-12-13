@@ -1,10 +1,10 @@
 {
   "name": "PancakeSwap Extended",
-  "timestamp": "2024-09-19T10:57:12.436Z",
+  "timestamp": "2026-12-13T20:38:42.096Z",
   "version": {
     "major": 2,
     "minor": 16,
-    "patch": 245
+    "patch": 246
   },
   "logoURI": "https://pancakeswap.finance/logo.png",
   "keywords": [
@@ -3035,6 +3035,13 @@
       "chainId": 56,
       "decimals": 18,
       "logoURI": "https://tokens.pancakeswap.finance/images/0x55d398326f99059fF775485246999027B3197955.png"
+    },
+    {
+      "name": "Tether USD Bridged",
+      "symbol": "USDT.Z",
+      "address": "0x4a0db13FaC6B5E61Ab1361c0B043bAb6884d7db4",
+      "chainId": 56,
+      "decimals": 18
     },
     {
       "name": "USDV",

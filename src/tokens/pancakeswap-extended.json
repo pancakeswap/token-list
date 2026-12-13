@@ -3422,5 +3422,12 @@
     "chainId": 56,
     "decimals": 8,
     "logoURI": "https://tokens.pancakeswap.finance/images/0x0555E30da8f98308EdB960aa94C0Db47230d2B9c.png"
+  },
+  {
+    "name": "Tether USD Bridged",
+    "symbol": "USDT.Z",
+    "address": "0x4a0db13FaC6B5E61Ab1361c0B043bAb6884d7db4",
+    "chainId": 56,
+    "decimals": 18
   }
 ]
