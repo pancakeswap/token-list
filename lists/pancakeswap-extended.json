@@ -1,10 +1,10 @@
 {
   "name": "PancakeSwap Extended",
-  "timestamp": "2024-09-19T10:57:12.436Z",
+  "timestamp": "2026-12-25T16:15:51.000Z",
   "version": {
     "major": 2,
     "minor": 16,
-    "patch": 245
+    "patch": 246
   },
   "logoURI": "https://pancakeswap.finance/logo.png",
   "keywords": [
@@ -3435,6 +3435,38 @@
       "chainId": 56,
       "decimals": 18,
       "logoURI": "https://tokens.pancakeswap.finance/images/0x6985884C4392D348587B19cb9eAAf157F13271cd.png"
+    },
+    {
+      "name": "Coinage",
+      "symbol": "COINAGE",
+      "address": "0x3091aD989B4B99d0D1F33304e6578Dd6Ff98Ba67",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x3091aD989B4B99d0D1F33304e6578Dd6Ff98Ba67.png"
+    },
+    {
+      "name": "Visualize Value",
+      "symbol": "VV",
+      "address": "0xF4d457658483F6259F9C297A073751A92Fd79755",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0xF4d457658483F6259F9C297A073751A92Fd79755.png"
+    },
+    {
+      "name": "BIRC20",
+      "symbol": "BIRC20",
+      "address": "0x40199fB02F7f97aFCd7de87E7bccc26680DBeea0",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x40199fB02F7f97aFCd7de87E7bccc26680DBeea0.png"
+    },
+    {
+      "name": "AION20",
+      "symbol": "AION20",
+      "address": "0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://tokens.pancakeswap.finance/images/0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36.png"
     }
   ]
 }
