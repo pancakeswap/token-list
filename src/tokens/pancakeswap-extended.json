@@ -3422,5 +3422,37 @@
     "chainId": 56,
     "decimals": 8,
     "logoURI": "https://tokens.pancakeswap.finance/images/0x0555E30da8f98308EdB960aa94C0Db47230d2B9c.png"
+  },
+  {
+    "name": "Coinage",
+    "symbol": "COINAGE",
+    "address": "0x3091aD989B4B99d0D1F33304e6578Dd6Ff98Ba67",
+    "chainId": 56,
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0x3091aD989B4B99d0D1F33304e6578Dd6Ff98Ba67.png"
+  },
+  {
+    "name": "Visualize Value",
+    "symbol": "VV",
+    "address": "0xF4d457658483F6259F9C297A073751A92Fd79755",
+    "chainId": 56,
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0xF4d457658483F6259F9C297A073751A92Fd79755.png"
+  },
+  {
+    "name": "BIRC20",
+    "symbol": "BIRC20",
+    "address": "0x40199fB02F7f97aFCd7de87E7bccc26680DBeea0",
+    "chainId": 56,
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0x40199fB02F7f97aFCd7de87E7bccc26680DBeea0.png"
+  },
+  {
+    "name": "AION20",
+    "symbol": "AION20",
+    "address": "0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36",
+    "chainId": 56,
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0x0E1cCfa3da1861f6d1556b88Df2e7001C74B6b36.png"
   }
 ]
